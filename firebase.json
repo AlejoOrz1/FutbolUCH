@@ -1,0 +1,16 @@
+{
+  "hosting": {
+    "public": "C:\\Users\\PC\\Downloads\\FulboUCH (3)\\FulboUCH\\dist\\FulboUCH\\browser",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
